@@ -140,17 +140,3 @@ Langkah deployment:
 - Browser harus mengizinkan komunikasi dengan perangkat pada jaringan lokal.
 
 Catatan: GitHub Pages menggunakan HTTPS, sedangkan ESP32-CAM dapat menggunakan HTTP. Kebijakan keamanan browser seperti Mixed Content dapat membatasi streaming atau kontrol langsung dari halaman HTTPS.
-
-## Developer
-
-**CAMVISION — ESP32-CAM Dashboard**
-
-Developed by: Arfiyu Faras Raditya
-
-GitHub Repository:
-
-https://github.com/ArfiyuFarasRaditya/esp32CAM_Arfiyufras
-
----
-
-CAMVISION — Wireless Camera Monitoring and Control Dashboard.
